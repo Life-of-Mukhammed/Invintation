@@ -500,10 +500,10 @@ body.loading {
 
 .block_2_ring {
   position: absolute;
-  top: 18%;
-  bottom: 18%;
-  left: 12%;
-  right: 12%;
+  top: 14%;
+  bottom: 14%;
+  left: 8%;
+  right: 8%;
   border: 1.5px solid #DCD0BE;
   border-radius: 999px;
 }
@@ -518,19 +518,19 @@ body.loading {
 
 .block_2_flower_top {
   position: absolute;
-  top: -6%;
-  left: -12%;
-  width: 42%;
+  top: -8%;
+  left: -8%;
+  width: 44%;
   z-index: 2;
   pointer-events: none;
 }
 
 .block_2_flower_bottom {
   position: absolute;
-  bottom: -8%;
+  bottom: -10%;
   left: 50%;
   transform: translateX(-50%);
-  width: 60%;
+  width: 62%;
   z-index: 2;
   pointer-events: none;
 }
