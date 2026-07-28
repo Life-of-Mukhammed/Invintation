@@ -300,34 +300,6 @@ body.loading {
   max-width: 200px;
 }
 
-.ayah-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  margin: 4px auto 6px;
-  padding: 14px 26px;
-  background: #1C2431;
-  border-radius: 999px;
-  box-shadow: 0 6px 18px rgba(28, 36, 49, 0.25);
-}
-
-.ayah-brace {
-  font-family: 'Forum', serif;
-  font-size: 18px;
-  color: #A7ADB0;
-  line-height: 1;
-}
-
-.ayah-text {
-  font-family: 'Noto Naskh Arabic', 'Traditional Arabic', serif;
-  font-size: 20px;
-  font-weight: 700;
-  color: #F5EFE6;
-  direction: rtl;
-  line-height: 1.6;
-  white-space: nowrap;
-}
 
 .decorative-elements {
   position: absolute;
@@ -751,16 +723,6 @@ body.loading {
   .invitation-container {
     max-width: 95vw;
     margin: 20px 0;
-  }
-
-  .ayah-badge {
-    padding: 12px 16px;
-    gap: 6px;
-  }
-
-  .ayah-text {
-    font-size: 16px;
-    white-space: normal;
   }
 
   .decorative-elements_flower {
