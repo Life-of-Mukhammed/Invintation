@@ -16,10 +16,17 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from invitation.views import invitation, basic_invitation
+from invitation.views import (
+    invitation,
+    basic_invitation,
+    kelin_basic_invitation,
+    kelin_invitation,
+)
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', basic_invitation, name='basic_invitation'),
-    path('<str:name>/', invitation, name='invitation'),
+    path('kiyov/', basic_invitation, name='basic_invitation'),
+    path('kiyov/<str:name>/', invitation, name='invitation'),
+    path('kelin/', kelin_basic_invitation, name='kelin_basic_invitation'),
+    path('kelin/<str:name>/', kelin_invitation, name='kelin_invitation'),
 ]

@@ -83,7 +83,7 @@ function initScrollHint() {
 	}, 10000)
 }
 
-// 🧠 6. Главный запуск — через 3 сек после loader
+// 🧠 6. Главный запуск — через 2 сек после loader
 window.addEventListener('load', () => {
 	setTimeout(() => {
 		document.getElementById('loader-wrapper').classList.add('hidden')
@@ -93,5 +93,5 @@ window.addEventListener('load', () => {
 		ScrollTrigger.refresh()
 		document.getElementById('loader-wrapper').classList.add('hidden')
 		document.body.classList.remove('loading') // 🔥 Вернули скролл
-	}, 3000) // ⏱️ Задержка на loader
+	}, 2000) // ⏱️ Задержка на loader
 })

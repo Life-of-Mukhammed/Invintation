@@ -17,7 +17,9 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Forum&family=Frank+Ruhl+Libre:wght@300..900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="../static/special/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="{% static "special/style.css" %}">
 </head>
 
 <body class="loading">
@@ -42,10 +44,10 @@
       <div class="decorative-elements">
         <div class="flower-5"></div>
         <div class="svg-line">
-          <img src="../static/special/img/line.svg" alt="decorative line" width="6" height="215">
+          <img src="{% static "special/img/line.svg" %}" alt="decorative line" width="6" height="215">
         </div>
         <div class="svg-line svg_line_1">
-          <img src="../static/special/img/line1.svg" alt="decorative line" width="6" height="215">
+          <img src="{% static "special/img/line1.svg" %}" alt="decorative line" width="6" height="215">
         </div>
 
         <div class="decorative-elements_flower">
@@ -92,6 +94,11 @@
           <div class="date-number number quote">08</div> <!-- Добавил класс -->
           <div class="content__date_boll"></div>
           <div class="date-number number quote">26</div> <!-- Добавил класс -->
+        </div>
+        <div class="ayah-badge">
+          <span class="ayah-brace">{</span>
+          <span class="ayah-text">وَخَلَقْنَاكُمْ أَزْوَاجًا</span>
+          <span class="ayah-brace">}</span>
         </div>
         <div class="bottom-text quote">
           Биз учун бу муборак кун<br>
@@ -166,8 +173,8 @@
     </div>
     <div class="block_2">
       <div class="block_2_frame">
-        <img class="block_2_flower_top" src="../static/special/img/flower.png" alt="">
-        <img class="block_2_flower_bottom" src="../static/special/img/flower-down.png" alt="">
+        <img class="block_2_flower_top" src="{% static "special/img/flower.png" %}" alt="">
+        <img class="block_2_flower_bottom" src="{% static "special/img/flower-down.png" %}" alt="">
         <div class="block_2_ring"></div>
         <div class="content_block_2">
           <div class="block_2_monogram">
@@ -232,7 +239,7 @@
 
 
   <!-- Твой файл -->
-  <script src="../static/special/app.js"></script>
+  <script src="{% static "special/app.js" %}"></script>
 
 
 
